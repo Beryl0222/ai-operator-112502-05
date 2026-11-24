@@ -1,0 +1,7 @@
+{
+  "name": "topk_shards",
+  "version": "1",
+  "description": "分片候选、并列分数、证据版本和撤回资料。",
+  "input_file": "data/input.json",
+  "implementation": "由项目使用者根据业务契约提供"
+}

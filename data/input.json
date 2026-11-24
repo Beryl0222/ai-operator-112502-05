@@ -1,0 +1,39 @@
+{
+  "query_id": "q-7",
+  "k": 3,
+  "shards": [
+    {
+      "shard_id": "gpu-a",
+      "candidates": [
+        {
+          "doc_id": "d1",
+          "score": 0.8,
+          "evidence_version": "e1"
+        },
+        {
+          "doc_id": "d2",
+          "score": 0.7,
+          "evidence_version": "e1"
+        }
+      ]
+    },
+    {
+      "shard_id": "gpu-b",
+      "candidates": [
+        {
+          "doc_id": "d1",
+          "score": 0.8,
+          "evidence_version": "e2"
+        },
+        {
+          "doc_id": "d3",
+          "score": 0.7,
+          "evidence_version": "e1"
+        }
+      ]
+    }
+  ],
+  "withdrawn": [
+    "d2"
+  ]
+}
